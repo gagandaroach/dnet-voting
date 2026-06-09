@@ -1,21 +1,22 @@
 :root {
-  --bg: #0f1419;
-  --panel: #1a2230;
-  --panel-2: #222d3d;
-  --ink: #eef2f7;
-  --muted: #9fb0c3;
-  --accent: #4f9dff;
-  --gold: #ffcb45;
-  --ok: #43c884;
-  --err: #ff6b6b;
-  --line: #2c3a4d;
+  --bg: #f5f8fc;
+  --panel: #ffffff;
+  --panel-2: #eef3f9;
+  --ink: #16202c;
+  --muted: #5d6b7c;
+  --accent: #2563eb;
+  --gold: #e8910c;
+  --ok: #1a9e5f;
+  --err: #dc3545;
+  --line: #dce3ec;
+  --shadow: 0 1px 3px rgba(20, 35, 60, 0.08), 0 4px 16px rgba(20, 35, 60, 0.05);
 }
 
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
-  background: linear-gradient(180deg, #0c1118, #0f1419 240px);
+  background: linear-gradient(180deg, #e9f1fb, #f5f8fc 260px);
   color: var(--ink);
   font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
@@ -25,6 +26,7 @@ body {
 .topbar {
   background: var(--panel);
   border-bottom: 1px solid var(--line);
+  box-shadow: 0 1px 8px rgba(20, 35, 60, 0.06);
   position: sticky;
   top: 0;
   z-index: 5;
@@ -82,15 +84,15 @@ body {
 .chip b { color: var(--gold); }
 .chip button {
   border: none;
-  background: #38465a;
-  color: var(--ink);
+  background: #d4dce6;
+  color: #2a3645;
   width: 22px;
   height: 22px;
   border-radius: 50%;
   cursor: pointer;
   line-height: 1;
 }
-.chip button:hover { background: var(--err); }
+.chip button:hover { background: var(--err); color: #fff; }
 
 .cards {
   display: grid;
@@ -105,9 +107,10 @@ body {
   padding: 16px;
   display: flex;
   flex-direction: column;
-  transition: border-color 0.15s, transform 0.1s;
+  box-shadow: var(--shadow);
+  transition: border-color 0.15s, transform 0.1s, box-shadow 0.15s;
 }
-.card.chosen { border-color: var(--gold); }
+.card.chosen { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold), var(--shadow); }
 .card-head {
   display: flex;
   align-items: flex-start;
@@ -160,11 +163,12 @@ body {
   border: 1px solid var(--line);
   border-bottom: none;
   border-radius: 12px 12px 0 0;
+  box-shadow: 0 -2px 16px rgba(20, 35, 60, 0.1);
 }
 
 .btn {
   background: var(--accent);
-  color: #03101f;
+  color: #fff;
   border: none;
   border-radius: 10px;
   padding: 12px 20px;
@@ -191,8 +195,9 @@ body {
   border: 1px solid var(--line);
   border-radius: 12px;
   margin-bottom: 10px;
+  box-shadow: var(--shadow);
 }
-.row.leader { border-color: var(--gold); }
+.row.leader { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold), var(--shadow); }
 .rank { font-size: 1.3rem; width: 34px; text-align: center; flex: none; }
 .bar-wrap { flex: 1; min-width: 0; }
 .bar-head { display: flex; justify-content: space-between; gap: 10px; }
