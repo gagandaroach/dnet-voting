@@ -1,0 +1,29 @@
+{{- if .Values.ingress.enabled }}
+# TLS is served by Traefik's websecure entrypoint, which holds the *.dekho.dev
+# wildcard cert (Let's Encrypt, Cloudflare DNS-01) — so no secretName or
+# per-host certresolver here. dnet-voting.dekho.dev resolves via the
+# *.dekho.dev wildcard CNAME, so no DNS record is needed either.
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: {{ .Release.Name }}
+  annotations:
+    traefik.ingress.kubernetes.io/router.entrypoints: {{ .Values.ingress.entrypoint }}
+spec:
+  {{- with .Values.ingress.className }}
+  ingressClassName: {{ . }}
+  {{- end }}
+  rules:
+    {{- range .Values.ingress.hosts }}
+    - host: {{ . | quote }}
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: {{ $.Release.Name }}
+                port:
+                  number: {{ $.Values.service.port }}
+    {{- end }}
+{{- end }}

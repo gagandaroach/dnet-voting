@@ -1,0 +1,6 @@
+apiVersion: v2
+name: dnet-voting
+description: Family ranked-choice voting site, served behind Traefik on the dekho.dev k3s cluster
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

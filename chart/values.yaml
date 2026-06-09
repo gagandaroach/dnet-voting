@@ -1,0 +1,45 @@
+image:
+  repository: dnet-voting
+  tag: latest
+  pullPolicy: IfNotPresent
+
+replicas: 1
+
+service:
+  port: 80
+  targetPort: 3000
+
+ingress:
+  enabled: true
+  className: traefik
+  # websecure serves the *.dekho.dev wildcard cert from the entrypoint default —
+  # no per-host certresolver / secretName needed (see k3s-setup/docs/networking.md).
+  entrypoint: websecure
+  hosts:
+    - dnet-voting.dekho.dev
+
+# Ballots are a single JSON file written in-process. RWO PVC pinned to the
+# node where zfs-bh-cache lives, with a Recreate rollout so two pods never
+# hold the file at once.
+persistence:
+  enabled: true
+  storageClass: zfs-bh-cache
+  size: 1Gi
+  mountPath: /app/data
+
+# node:alpine's built-in "node" user is uid/gid 1000, and the image runs as it.
+# The provisioned PVC mounts empty + root-owned, so without fsGroup the app
+# (uid 1000) can't write votes.json. fsGroup makes the kubelet hand the volume
+# to gid 1000 so ballots persist.
+podSecurityContext:
+  fsGroup: 1000
+
+nodeSelector:
+  kubernetes.io/hostname: blackhole.daroach.lan
+
+resources:
+  requests:
+    cpu: 25m
+    memory: 64Mi
+  limits:
+    memory: 256Mi
