@@ -1,0 +1,7 @@
+.git
+.gitignore
+data
+*.heic
+*.png
+README.md
+.DS_Store

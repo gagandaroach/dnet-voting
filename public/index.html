@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Family Museum Vote</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <h1>🗽 Family Museum Vote</h1>
+      <nav><a href="/results">See results →</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <p>Which NYC museums should we visit? Tap to rank your <strong>top 3</strong> in order
+        (1st pick is worth the most). You can change your picks any time.</p>
+
+      <label class="namefield">
+        Your name
+        <input id="voter" type="text" maxlength="60" placeholder="e.g. Grandma" autocomplete="name" />
+      </label>
+
+      <div id="picks" class="picks" aria-live="polite"></div>
+    </section>
+
+    <section id="cards" class="cards"></section>
+
+    <div class="actionbar">
+      <div id="msg" class="msg" role="status"></div>
+      <button id="submit" class="btn" disabled>Submit my ranking</button>
+    </div>
+  </main>
+
+  <script src="/vote.js"></script>
+</body>
+</html>

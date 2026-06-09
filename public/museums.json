@@ -1,0 +1,102 @@
+[
+  {
+    "id": "the-met",
+    "name": "The Met",
+    "score": 9.8,
+    "bestFor": "First-time NYC museum, art lovers, world history.",
+    "highlights": "Egypt, European paintings, armor, sculpture.",
+    "whyGo": "Biggest range; feels like the classic NYC museum.",
+    "watchOut": "Too large for one quick visit; choose 2-3 wings.",
+    "pairWith": "Central Park or Museum Mile."
+  },
+  {
+    "id": "amnh",
+    "name": "AMNH / Natural History",
+    "score": 9.5,
+    "bestFor": "Kids, families, science fans, dinosaur lovers.",
+    "highlights": "Fossils, space, animals, oceans, human origins.",
+    "whyGo": "Very visual; good even if people dislike art museums.",
+    "watchOut": "Crowded; special exhibits need planning.",
+    "pairWith": "Central Park or Upper West Side food."
+  },
+  {
+    "id": "moma",
+    "name": "MoMA",
+    "score": 9.3,
+    "bestFor": "Modern art, design, photography, short visits.",
+    "highlights": "Famous modern works, architecture, film, design.",
+    "whyGo": "Easier to finish than The Met; strong 2-hour option.",
+    "watchOut": "Crowded; pricey admission for every visitor.",
+    "pairWith": "Midtown, Rockefeller Center, or shopping."
+  },
+  {
+    "id": "nine-eleven",
+    "name": "9/11 Memorial & Museum",
+    "score": 9.2,
+    "bestFor": "Serious history, reflection, older students/adults.",
+    "highlights": "Memorial pools, artifacts, timeline.",
+    "whyGo": "Essential for understanding modern NYC history.",
+    "watchOut": "Emotionally heavy; not a casual fun-day museum.",
+    "pairWith": "One World Observatory or a quiet walk."
+  },
+  {
+    "id": "whitney",
+    "name": "Whitney Museum",
+    "score": 8.9,
+    "bestFor": "American art, contemporary culture, city views.",
+    "highlights": "Rotating exhibits, terraces, Meatpacking location.",
+    "whyGo": "Feels current, stylish, and very NYC.",
+    "watchOut": "Smaller than The Met/MoMA; exhibits may be abstract.",
+    "pairWith": "High Line, Little Island, Chelsea Market."
+  },
+  {
+    "id": "guggenheim",
+    "name": "Guggenheim",
+    "score": 8.7,
+    "bestFor": "Architecture, design, and a shorter Museum Mile stop.",
+    "highlights": "Frank Lloyd Wright spiral building and ramp walk.",
+    "whyGo": "The building itself is memorable and photo-friendly.",
+    "watchOut": "Visit quality depends heavily on the current exhibit.",
+    "pairWith": "The Met, Central Park, or Upper East Side."
+  },
+  {
+    "id": "brooklyn",
+    "name": "Brooklyn Museum",
+    "score": 8.6,
+    "bestFor": "Global art, Egyptian art, Brooklyn-based visitors.",
+    "highlights": "Egyptian collection, decorative arts, feminist art.",
+    "whyGo": "Strong collection without Manhattan tourist pressure.",
+    "watchOut": "Less convenient if your day is all in Manhattan.",
+    "pairWith": "Brooklyn Botanic Garden or Prospect Park."
+  },
+  {
+    "id": "intrepid",
+    "name": "Intrepid Museum",
+    "score": 8.5,
+    "bestFor": "Planes, ships, military history, engineering minds.",
+    "highlights": "Aircraft carrier, submarine, aircraft, space shuttle.",
+    "whyGo": "Interactive and physical; not just gallery walking.",
+    "watchOut": "Weather matters; lots of walking and stairs.",
+    "pairWith": "Hudson River walk or Midtown West."
+  },
+  {
+    "id": "frick",
+    "name": "Frick Collection",
+    "score": 8.4,
+    "bestFor": "Calm classic art, adults, quiet refined visits.",
+    "highlights": "European paintings, decorative arts, mansion feel.",
+    "whyGo": "Polished, peaceful, and less chaotic than big museums.",
+    "watchOut": "Smaller and less exciting for young kids.",
+    "pairWith": "Central Park or Upper East Side cafes."
+  },
+  {
+    "id": "mcny",
+    "name": "Museum of the City of NY",
+    "score": 8.2,
+    "bestFor": "NYC culture, local history, urban studies.",
+    "highlights": "Neighborhoods, design, politics, identity, city growth.",
+    "whyGo": "Helps visitors understand NYC itself, not just art.",
+    "watchOut": "More reading-based; fewer blockbuster objects.",
+    "pairWith": "Museum Mile, East Harlem, Central Park."
+  }
+]

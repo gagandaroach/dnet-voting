@@ -1,0 +1,19 @@
+services:
+  vote:
+    build: .
+    image: dnet-voting:latest
+    container_name: dnet-voting
+    restart: unless-stopped
+    # Host port 8080 -> container 3000. Put your reverse proxy (daroach.net)
+    # in front of this, or change the left side to expose a different port.
+    ports:
+      - "8080:3000"
+    volumes:
+      # Ballots survive restarts and rebuilds.
+      - vote-data:/app/data
+    environment:
+      - PORT=3000
+      - DATA_DIR=/app/data
+
+volumes:
+  vote-data:
